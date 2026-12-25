@@ -1,0 +1,335 @@
+{
+  "header": {
+    "lesson": "Heat and Temperature",
+    "area": "Science",
+    "term_week": "Term 3 | Week 1 | [date, January 4-8, 2027]",
+    "section": "Grade 7 - [section]",
+    "teacher_label": "Teacher",
+    "teacher": "[name]",
+    "sessions": 1,
+    "references": "DepEd Science 7 Lesson Exemplar and Learning Activity Sheet (Quarter 3 Week 7); MATATAG Science Curriculum Guide (2023), page 48; Three-Term Budget of Work, Grade 7 Science (April 8, 2026), page 8",
+    "ai_declaration": "Claude (Anthropic) was used to organize, word and format this plan in the ILAW format. The objectives and main activity were chosen by the teacher from options based on the DepEd Quarter 3 Week 7 exemplar and activity sheet. Claude picked the review, discussion and most assessment items from the same materials, shortened the main activity to fit 45 minutes, and drafted assessment item 4, the expected answers, the integration and the extended activity."
+  },
+  "intentions": {
+    "content_standard": "The particle model explains natural systems and processes.",
+    "performance_standard": "By the end of the Term, learners use their curiosity, knowledge and understanding, and skills to propose solutions to problems related to energy.",
+    "competency": "Explain the difference between heat and temperature",
+    "code": "CG Q3 LC8",
+    "objectives": [
+      {
+        "id": "O1",
+        "text": "Describe heat as energy transferred because of a temperature difference."
+      },
+      {
+        "id": "O2",
+        "text": "Differentiate heat and temperature through the concept of energy transfer."
+      }
+    ],
+    "learner_context": "[Teacher to write: what you have observed about this class, their strengths and interests, and possible barriers to learning. Do not name learners.]"
+  },
+  "pre_lesson": [
+    {
+      "activity": "Preliminaries",
+      "plain": true,
+      "minutes": 2,
+      "routine": true,
+      "content": [
+        "Opening prayer, greetings, attendance and classroom rules."
+      ]
+    },
+    {
+      "activity": "See, Think, Wonder",
+      "minutes": 4,
+      "objectives": [
+        "O1"
+      ],
+      "content": [
+        "Shows a glass of hot water and a glass of cold water. Draws three columns on the board: See, Think, Wonder.",
+        {
+          "questions": [
+            {
+              "q": "What do you see?",
+              "a": "Steam or a warm glass; water droplets on the cold glass."
+            },
+            {
+              "q": "What do you think is happening to the hot water as it stands here?",
+              "a": "It is cooling down."
+            },
+            {
+              "q": "What do you wonder about heat?",
+              "a": "Answers vary. Keep one or two questions on the board for the discussion."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flow": [
+    {
+      "activity": "Introducing the lesson",
+      "plain": true,
+      "minutes": 3,
+      "objectives": [
+        "O1",
+        "O2"
+      ],
+      "content": [
+        "Presents the two objectives. Asks learners to predict: “If we move a hot spoon into tap water, what will happen to the spoon and to the water?” Records two or three predictions."
+      ]
+    },
+    {
+      "activity": "“Spoon in Three Waters”",
+      "minutes": 17,
+      "objectives": [
+        "O1",
+        "O2"
+      ],
+      "content": [
+        {
+          "label": "Materials for each group",
+          "content": [
+            "3 clear heat-safe glasses or mugs, 1 metal spoon, hot water, tap water, cold water, timer, paper and pen, thermometer (if available)"
+          ]
+        },
+        {
+          "label": "Safety",
+          "content": [
+            "The teacher pours the hot water. Use water that is hot but not boiling. Learners hold only the dry end of the handle and touch the spoon briefly. Wipe spills right away."
+          ]
+        },
+        {
+          "label": "Procedure",
+          "content": [
+            {
+              "steps": [
+                "Divide the class into groups. Assign a timer, a spoon handler, a recorder and a reporter. (3 minutes)",
+                "Label the glasses hot, tap and cold. Record the starting temperature of each, or write hot, tap or cold if there is no thermometer.",
+                "Place the spoon in the hot water for 1 minute. Take it out, feel the handle briefly, and record.",
+                "Move the spoon to the tap water for 1 minute. Record any change in the spoon and the water.",
+                "Move the spoon to the cold water for 1 minute. Record again. (Steps 2 to 5: 8 minutes)",
+                "Answer the guide questions as a group. Two groups report. (6 minutes)"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Observation table",
+          "content": [
+            {
+              "table": [
+                [
+                  "Glass",
+                  "Starting temperature",
+                  "Spoon after 1 minute",
+                  "Water after 1 minute"
+                ],
+                [
+                  "Hot water",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Tap water",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Cold water",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              "widths": [
+                1.1,
+                1.4,
+                1.35,
+                1.35
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Guide questions",
+          "content": [
+            {
+              "questions": [
+                {
+                  "q": "What happened to the temperature of the spoon in each glass?",
+                  "a": "It went up in the hot water, then went down in the tap water and again in the cold water."
+                },
+                {
+                  "q": "What happened to the tap water and the cold water when the warmer spoon was placed in them?",
+                  "a": "They warmed slightly. The change may be too small to feel or measure because there is much more water than spoon."
+                },
+                {
+                  "q": "What can you conclude about the direction of heat transfer?",
+                  "a": "Heat moves from the hotter object to the cooler one until both reach the same temperature."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "activity": "Comparing heat and temperature",
+      "plain": true,
+      "minutes": 13,
+      "objectives": [
+        "O1",
+        "O2"
+      ],
+      "content": [
+        "Uses the groups' results to explain the two ideas:",
+        {
+          "bullets": [
+            "**Heat** is energy transferred from a hotter object to a cooler one because of their temperature difference. Its SI unit is the joule (J).",
+            "**Temperature** tells how hot or cold an object is. It is a measure of the average kinetic energy of its particles. Its SI unit is the kelvin (K). The degree Celsius (°C) is common in daily use.",
+            "In the activity, heat is what moved between the spoon and the water. Temperature is what changed."
+          ]
+        },
+        "Learners complete a Venn diagram in pairs. Checks it with the class.",
+        {
+          "table": [
+            [
+              "Heat",
+              "Both",
+              "Temperature"
+            ],
+            [
+              "Energy being transferred; moves from hotter to cooler; measured in joules",
+              "Related to the energy of particles; involved when objects warm or cool",
+              "How hot or cold an object is; average kinetic energy of particles; measured in kelvin or °C with a thermometer"
+            ]
+          ],
+          "widths": [
+            1.75,
+            1.7,
+            1.75
+          ]
+        },
+        {
+          "label": "Check for understanding",
+          "content": [
+            {
+              "questions": [
+                {
+                  "q": "When you hold a glass of cold water, does cold move into your hand?",
+                  "a": "No. Heat moves from your warmer hand to the colder glass, so your hand feels cold."
+                },
+                {
+                  "q": "When does heat transfer between two objects stop?",
+                  "a": "When they reach the same temperature."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "resources": "Heat-safe glasses or mugs, metal spoons, hot, tap and cold water, thermometers (if available), timer, paper and pen, board, exit slips. If hot water is not available for every group, do the activity as one demonstration with learners recording.",
+  "integration": [
+    "**Mathematics:** Reading and comparing temperature values.",
+    "**English:** Explaining observations in complete sentences.",
+    "**Health and safety:** Handling hot liquids carefully at home and in school."
+  ],
+  "assessment": [
+    {
+      "activity": "Individual exit slip",
+      "plain": true,
+      "minutes": 6,
+      "objectives": [
+        "O1",
+        "O2"
+      ],
+      "content": [
+        "Items 1 to 3 are one point each. Item 4 is two points. Learners may answer item 4 with a labelled drawing.",
+        {
+          "questions": [
+            {
+              "q": "What is heat?",
+              "a": "b",
+              "choices": [
+                "(a) A measure of temperature",
+                "(b) A form of energy transfer due to temperature differences",
+                "(c) A measure of the kinetic energy of particles",
+                "(d) A unit of temperature measurement"
+              ]
+            },
+            {
+              "q": "Heat flows from regions of _____ temperature to regions of _____ temperature.",
+              "a": "c",
+              "choices": [
+                "(a) higher, higher",
+                "(b) lower, higher",
+                "(c) higher, lower",
+                "(d) lower, lower"
+              ]
+            },
+            {
+              "q": "Which statement is true about temperature?",
+              "a": "a",
+              "choices": [
+                "(a) It is a measure of the average kinetic energy of particles in a substance.",
+                "(b) It is a measure of the potential energy of particles in a substance.",
+                "(c) It is a measure of the volume of a substance.",
+                "(d) It is a measure of the density of a substance."
+              ]
+            },
+            {
+              "q": "A hot metal spoon is placed in a glass of cold water. Use this example to explain the difference between heat and temperature.",
+              "a": "Heat is the energy that moves from the hot spoon to the cold water (1 point). Temperature is how hot or cold each one is: the spoon's goes down and the water's goes up slightly (1 point)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "assessment_map": [
+    {
+      "item": 1,
+      "objectives": [
+        "O1"
+      ]
+    },
+    {
+      "item": 2,
+      "objectives": [
+        "O1"
+      ]
+    },
+    {
+      "item": 3,
+      "objectives": [
+        "O2"
+      ]
+    },
+    {
+      "item": 4,
+      "objectives": [
+        "O1",
+        "O2"
+      ]
+    }
+  ],
+  "extended": [
+    "**Heat at Home:** Find one situation at home where something warms up or cools down. Draw it, add an arrow to show the direction of heat transfer, and write which object's temperature went up and which went down.",
+    "**For learners who need more support:** Redraw the spoon activity and label where heat moved in each glass."
+  ],
+  "signatures": [
+    {
+      "label": "Prepared by:",
+      "name": "[NAME]",
+      "position": "[Position]"
+    },
+    {
+      "label": "Checked and Observed by:",
+      "name": "[NAME]",
+      "position": "[Position]"
+    }
+  ]
+}

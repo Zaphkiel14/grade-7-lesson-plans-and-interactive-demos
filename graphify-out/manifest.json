@@ -1,0 +1,1124 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1798175480.4906085,
+    "seen": 1798178130.3885753,
+    "ast_hash": "006012ec5a3dce23a1175d927b6408ad",
+    "semantic_hash": ""
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1798175480.4896095,
+    "seen": 1798178130.3885753,
+    "ast_hash": "c232166e6492ba1ed955030b16979b05",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1798180987.4006412,
+    "seen": 1798180995.1901784,
+    "ast_hash": "0d259f60dcbcd02d3d6ea43c991ff350",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q1_W1.md": {
+    "mtime": 1798178244.8308392,
+    "seen": 1798178304.0606573,
+    "ast_hash": "53a36da0d6776bbb624af5910727510c",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q1_W2.md": {
+    "mtime": 1798178244.9062326,
+    "seen": 1798178304.0606573,
+    "ast_hash": "c45eefe18860d9e1b6da23f71ce9362d",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q1_W3.md": {
+    "mtime": 1798178245.0212898,
+    "seen": 1798178304.0606573,
+    "ast_hash": "9795fec6658621aaa5ae7c7caccfb960",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q1_W4.md": {
+    "mtime": 1798178245.1456926,
+    "seen": 1798178304.0606573,
+    "ast_hash": "61aa5dfbdeccf6b4a82b46afa39be1be",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q1_W5.md": {
+    "mtime": 1798178245.323673,
+    "seen": 1798178304.0606573,
+    "ast_hash": "b12a1d18ad2661b5b5f783e84fb1571e",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q1_W6.md": {
+    "mtime": 1798178245.4563766,
+    "seen": 1798178304.0606573,
+    "ast_hash": "376786153d467309d4724a8752ab354d",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q1_W7.md": {
+    "mtime": 1798178245.5753393,
+    "seen": 1798178304.0606573,
+    "ast_hash": "d67127951a21efea6eddff9211b7a814",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q1_W8.md": {
+    "mtime": 1798178245.701975,
+    "seen": 1798178304.0606573,
+    "ast_hash": "c0670562585ffbf3efbbc19a3a3244a6",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q2_W1.md": {
+    "mtime": 1798178248.2364988,
+    "seen": 1798178304.0606573,
+    "ast_hash": "614557dbeb81cd2e84707a0d21b22aba",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q2_W2.md": {
+    "mtime": 1798178247.413377,
+    "seen": 1798178304.0606573,
+    "ast_hash": "5abd20818d2beecf031fafeb0b83a11c",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q2_W3.md": {
+    "mtime": 1798178247.465927,
+    "seen": 1798178304.0606573,
+    "ast_hash": "b7b5aecc303d2651e2dc9144f0ce5e87",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q2_W4.md": {
+    "mtime": 1798178247.663176,
+    "seen": 1798178304.0606573,
+    "ast_hash": "00d7bde8cd949c3d988421a8395719e0",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q2_W5.md": {
+    "mtime": 1798178247.8407612,
+    "seen": 1798178304.0606573,
+    "ast_hash": "39cbfb3a710a4426fe0d81cfdf629a16",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q2_W6.md": {
+    "mtime": 1798178247.9517393,
+    "seen": 1798178304.0606573,
+    "ast_hash": "5880010a058707ab2ecd4dbcde48f19e",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q2_W7.md": {
+    "mtime": 1798178248.02226,
+    "seen": 1798178304.0606573,
+    "ast_hash": "aa9f0e0065cf54b755ccc5ac57676b6f",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q2_W8.md": {
+    "mtime": 1798178248.1294134,
+    "seen": 1798178304.0606573,
+    "ast_hash": "03a5fab7404a7cddd9a46aa0223c0626",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q3_W1.md": {
+    "mtime": 1798178249.558977,
+    "seen": 1798178304.0606573,
+    "ast_hash": "36afaa9a57a18c0a35a6d2fa1ebb67bd",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q3_W2.md": {
+    "mtime": 1798178249.6983602,
+    "seen": 1798178304.0606573,
+    "ast_hash": "972b92906dd15b2eb6ba50fbbb5101c7",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q3_W3.md": {
+    "mtime": 1798178249.8345237,
+    "seen": 1798178304.0606573,
+    "ast_hash": "c296937408b6e77c1d403b5c2d40f614",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q3_W4.md": {
+    "mtime": 1798178249.9485373,
+    "seen": 1798178304.0606573,
+    "ast_hash": "c466dead446c8e17315bac8b0835e1c7",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q3_W5.md": {
+    "mtime": 1798178250.0246637,
+    "seen": 1798178304.0606573,
+    "ast_hash": "2cb2fdc63b1208b1e79e4195e2a97b3d",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q3_W6.md": {
+    "mtime": 1798178250.1127434,
+    "seen": 1798178304.0606573,
+    "ast_hash": "3c487bef16d511705193016d5fd40da0",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q3_W7.md": {
+    "mtime": 1798178250.2131498,
+    "seen": 1798178304.0606573,
+    "ast_hash": "dc5d0433350fab97046b4733f6d1ce25",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q3_W8.md": {
+    "mtime": 1798178250.310146,
+    "seen": 1798178304.0606573,
+    "ast_hash": "b8cc65084ae29574e8ddaa4d13045eba",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q4_W1.md": {
+    "mtime": 1798178251.3396406,
+    "seen": 1798178304.0606573,
+    "ast_hash": "aa22d82e9003590e0e250d48b4e35f64",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q4_W2.md": {
+    "mtime": 1798178251.4395976,
+    "seen": 1798178304.0606573,
+    "ast_hash": "e13e3ca3e203d822241c4670d7e101a4",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q4_W3.md": {
+    "mtime": 1798178251.5003378,
+    "seen": 1798178304.0606573,
+    "ast_hash": "d21c0daced45d1c9c9d1303b8e4a91eb",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q4_W4.md": {
+    "mtime": 1798178251.5376513,
+    "seen": 1798178304.0606573,
+    "ast_hash": "38e6624007c527be4e41bf34b80edbdb",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q4_W5.md": {
+    "mtime": 1798178251.6325645,
+    "seen": 1798178304.0606573,
+    "ast_hash": "72da0854f898ca24bf28662a56b452d3",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q4_W6.md": {
+    "mtime": 1798178251.6718605,
+    "seen": 1798178304.0606573,
+    "ast_hash": "39b9c669c022a8347824210275d9bed8",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q4_W7.md": {
+    "mtime": 1798178251.7213402,
+    "seen": 1798178304.0606573,
+    "ast_hash": "d8bb17518cd9c4f9e82231ed48723878",
+    "semantic_hash": ""
+  },
+  "References/text/activity-sheets/LAS_Q4_W8.md": {
+    "mtime": 1798178251.7816799,
+    "seen": 1798178304.0606573,
+    "ast_hash": "6979c5a4401d05cd12404d4b69b116e9",
+    "semantic_hash": ""
+  },
+  "References/text/curriculum/Budget_of_Work_G7.md": {
+    "mtime": 1798178243.45618,
+    "seen": 1798178304.0606573,
+    "ast_hash": "8c47cf0e187a72db6ac7b401b3c77d42",
+    "semantic_hash": ""
+  },
+  "References/text/curriculum/Curriculum_Guide.md": {
+    "mtime": 1798178244.4283392,
+    "seen": 1798178304.0606573,
+    "ast_hash": "61b7c93d06ca5c90c9d3b23f132d3fdd",
+    "semantic_hash": ""
+  },
+  "References/text/curriculum/OUTDATED_MELCs.md": {
+    "mtime": 1798178244.635978,
+    "seen": 1798178304.0606573,
+    "ast_hash": "9c7b35804c75841bb40fee00931bd636",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q1_W1.md": {
+    "mtime": 1798178246.9090729,
+    "seen": 1798178304.0606573,
+    "ast_hash": "308eb033c1816f587c1221b94053593e",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q1_W2.md": {
+    "mtime": 1798178245.8960695,
+    "seen": 1798178304.0606573,
+    "ast_hash": "934a63e6a5a0129fad550b7302c4a703",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q1_W3.md": {
+    "mtime": 1798178246.0649154,
+    "seen": 1798178304.0606573,
+    "ast_hash": "7c3bc57c98b50ab5aedd39adbf4927e1",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q1_W4.md": {
+    "mtime": 1798178247.1228423,
+    "seen": 1798178304.0606573,
+    "ast_hash": "cde73c00e1295b531cd15e0a315682b4",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q1_W5.md": {
+    "mtime": 1798178247.3572464,
+    "seen": 1798178304.0606573,
+    "ast_hash": "eb98523e6cb3098ba81b326698e09a0a",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q1_W6.md": {
+    "mtime": 1798178246.3163362,
+    "seen": 1798178304.0606573,
+    "ast_hash": "b2af2ef43c7aefaf2c44125011dd19e3",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q1_W7.md": {
+    "mtime": 1798178246.522745,
+    "seen": 1798178304.0606573,
+    "ast_hash": "85d961a76007bd470ebd5e4dc0a62ce9",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q1_W8.md": {
+    "mtime": 1798178246.7105854,
+    "seen": 1798178304.0606573,
+    "ast_hash": "0a5466aada79f8157e252fc964fd2178",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q2_W1.md": {
+    "mtime": 1798178248.4434655,
+    "seen": 1798178304.0606573,
+    "ast_hash": "74f7bf6db686b051721782c85386f36a",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q2_W2.md": {
+    "mtime": 1798178249.219021,
+    "seen": 1798178304.0606573,
+    "ast_hash": "25a6781546f3e901cd2e48285f372932",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q2_W3.md": {
+    "mtime": 1798178249.3099363,
+    "seen": 1798178304.0606573,
+    "ast_hash": "b99352149b7097442eb64f18f8034b06",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q2_W4.md": {
+    "mtime": 1798178248.9007978,
+    "seen": 1798178304.0606573,
+    "ast_hash": "32fa4f388fe7dc0d0a25aff9fcb38e41",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q2_W5.md": {
+    "mtime": 1798178249.09247,
+    "seen": 1798178304.0606573,
+    "ast_hash": "dff603105e0a75441a62a411090fddc7",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q2_W6.md": {
+    "mtime": 1798178248.66523,
+    "seen": 1798178304.0606573,
+    "ast_hash": "efff4dfaf7c810ae3ee08351438e3526",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q2_W7.md": {
+    "mtime": 1798178249.3940647,
+    "seen": 1798178304.0606573,
+    "ast_hash": "7f0d2dbe125d3f8025911f8f5eb00cf7",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q2_W8.md": {
+    "mtime": 1798178249.5089407,
+    "seen": 1798178304.0606573,
+    "ast_hash": "9bba7b0e4eb45b874538880fdd596703",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q3_W1.md": {
+    "mtime": 1798178250.4151013,
+    "seen": 1798178304.0606573,
+    "ast_hash": "8e5c8aefec8fbe0bf4ceb7fac663d4bc",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q3_W2.md": {
+    "mtime": 1798178250.5684514,
+    "seen": 1798178304.0606573,
+    "ast_hash": "fe893a898f6b1b7e4a2e225653f3d68e",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q3_W3.md": {
+    "mtime": 1798178250.6944664,
+    "seen": 1798178304.0606573,
+    "ast_hash": "ba681e2fdd789889a2f8fde026d0ee1d",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q3_W4.md": {
+    "mtime": 1798178250.8291938,
+    "seen": 1798178304.0606573,
+    "ast_hash": "e1e293cee23371b477e14095d73a8b8d",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q3_W5.md": {
+    "mtime": 1798178250.9667518,
+    "seen": 1798178304.0606573,
+    "ast_hash": "4c307949c627dd9c6f1ae6fdea0bd5ca",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q3_W6.md": {
+    "mtime": 1798178251.076469,
+    "seen": 1798178304.0606573,
+    "ast_hash": "010fb9e43b111969c8a2293be0e614db",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q3_W7.md": {
+    "mtime": 1798178251.213739,
+    "seen": 1798178304.0606573,
+    "ast_hash": "d499be9348846f30551bcc371703fac0",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q3_W8.md": {
+    "mtime": 1798178251.3009841,
+    "seen": 1798178304.0606573,
+    "ast_hash": "0c612649052a8c03b4665c9254784fd0",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q4_W1.md": {
+    "mtime": 1798178251.915098,
+    "seen": 1798178304.0606573,
+    "ast_hash": "0a9d1de017abc0f5aae4fa28ade1fb9d",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q4_W2.md": {
+    "mtime": 1798178252.0818172,
+    "seen": 1798178304.0606573,
+    "ast_hash": "4c58096b815154442f93dd481d91471e",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q4_W3.md": {
+    "mtime": 1798178252.239974,
+    "seen": 1798178304.0606573,
+    "ast_hash": "f4bfc35378d75b84ce5099aa80b431fa",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q4_W4.md": {
+    "mtime": 1798178252.3782802,
+    "seen": 1798178304.0606573,
+    "ast_hash": "ebdd1b824afd45ddf75b618178bc6735",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q4_W5.md": {
+    "mtime": 1798178252.5260508,
+    "seen": 1798178304.0606573,
+    "ast_hash": "0a3de26c39de5e1ce898d228754083fc",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q4_W6.md": {
+    "mtime": 1798178252.6684413,
+    "seen": 1798178304.0606573,
+    "ast_hash": "e6986c708d3f5d64adf17f8f583ce9a9",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q4_W7.md": {
+    "mtime": 1798178252.8194287,
+    "seen": 1798178304.0606573,
+    "ast_hash": "63ad6062b7a9af69a31b1ad6e7d75ec9",
+    "semantic_hash": ""
+  },
+  "References/text/exemplars/LE_Q4_W8.md": {
+    "mtime": 1798178252.974813,
+    "seen": 1798178304.0606573,
+    "ast_hash": "42e47ee99e04a342ea121e7583f8cc4e",
+    "semantic_hash": ""
+  },
+  "References/text/orders/DO_s2024_010.md": {
+    "mtime": 1798178243.258775,
+    "seen": 1798178304.0606573,
+    "ast_hash": "6f38ff41b8d80087722d0702bf65cd5d",
+    "semantic_hash": ""
+  },
+  "References/text/orders/DO_s2024_012.md": {
+    "mtime": 1798178243.2677996,
+    "seen": 1798178304.0606573,
+    "ast_hash": "243ba9476e3b9144454c2db8e9de4454",
+    "semantic_hash": ""
+  },
+  "References/text/orders/DO_s2026_003.md": {
+    "mtime": 1798178243.1304727,
+    "seen": 1798178304.0606573,
+    "ast_hash": "1fab41c3aaa90c7d48f76b16e80022c2",
+    "semantic_hash": ""
+  },
+  "References/text/orders/DO_s2026_009.md": {
+    "mtime": 1798178243.0502474,
+    "seen": 1798178304.0606573,
+    "ast_hash": "0e1763553c2cab828822d8f8fd26863c",
+    "semantic_hash": ""
+  },
+  "References/text/orders/DO_s2026_016.md": {
+    "mtime": 1798178242.9378211,
+    "seen": 1798178304.0606573,
+    "ast_hash": "b5b4be67dda8a0c6545c86524a0b9d98",
+    "semantic_hash": ""
+  },
+  "References/text/orders/MATATAG_FAQs.md": {
+    "mtime": 1798178243.3568673,
+    "seen": 1798178304.0606573,
+    "ast_hash": "156b951339b185dd6b3ba593d3404af8",
+    "semantic_hash": ""
+  },
+  "References/text/samples/7E_plan_wrong_format.md": {
+    "mtime": 1798178244.6541712,
+    "seen": 1798178304.0606573,
+    "ast_hash": "48dae776b673400cd41c54d928f5cdd1",
+    "semantic_hash": ""
+  },
+  "References/text/textbook/Q3_book.md": {
+    "mtime": 1798178244.731783,
+    "seen": 1798178304.0606573,
+    "ast_hash": "00ab31a3c90c00b5892faf91f51f24eb",
+    "semantic_hash": ""
+  },
+  "docs/PLAN.md": {
+    "mtime": 1798180987.401639,
+    "seen": 1798180995.1901784,
+    "ast_hash": "ce84c3601e669ab7dce6323b1849d0c6",
+    "semantic_hash": ""
+  },
+  "References/(Budget Of Work) [G7] Science.pdf": {
+    "mtime": 1798175480.501649,
+    "seen": 1798178130.3885753,
+    "ast_hash": "5cc3b9eaa48f5607e641492a55c0737d",
+    "semantic_hash": ""
+  },
+  "References/(Curriculum Guide) MATATAG Science CG Grades 3-10.pdf": {
+    "mtime": 1798175480.5132618,
+    "seen": 1798178130.3885753,
+    "ast_hash": "d3c1542e55925974a1021b4e2caf4e4e",
+    "semantic_hash": ""
+  },
+  "References/(Reference Only but outdated curriculum)SCIENCE MELCS WITH CODE.pdf": {
+    "mtime": 1798175480.5174034,
+    "seen": 1798178130.3885753,
+    "ast_hash": "be553f7a2fc8175833d86f5b03dfb47a",
+    "semantic_hash": ""
+  },
+  "References/(Sample Only) Maam-Kates-Lesson-Plan.pdf": {
+    "mtime": 1798175480.659762,
+    "seen": 1798178130.3885753,
+    "ast_hash": "76273f5b557c0681e08a645e1089d19e",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Learning Activity Sheet/LAS_G7_Science_Q1_W1_FV.pdf": {
+    "mtime": 1798175480.7123728,
+    "seen": 1798178130.3885753,
+    "ast_hash": "753eaa0360c3e1fdc271e8d8d24599a2",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Learning Activity Sheet/LAS_G7_Science_Q1_W2_FV.pdf": {
+    "mtime": 1798175480.7184136,
+    "seen": 1798178130.3885753,
+    "ast_hash": "2ace00f87ea7da2ae9f6ab6c8656b6be",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Learning Activity Sheet/LAS_G7_Science_Q1_W3_FV.pdf": {
+    "mtime": 1798175480.724406,
+    "seen": 1798178130.3885753,
+    "ast_hash": "ef6242f79511ee8270b7c1d6d17e5bb1",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Learning Activity Sheet/LAS_G7_Science_Q1_W4_FV.pdf": {
+    "mtime": 1798175480.727405,
+    "seen": 1798178130.3885753,
+    "ast_hash": "d51907959ffd6656a9a8cc1abaeaa5ba",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Learning Activity Sheet/LAS_G7_Science_Q1_W5_FV.pdf": {
+    "mtime": 1798175480.7314138,
+    "seen": 1798178130.3885753,
+    "ast_hash": "b852b775bdb6f777001c84067930e4c5",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Learning Activity Sheet/LAS_G7_Science_Q1_W6_FV.pdf": {
+    "mtime": 1798175480.739375,
+    "seen": 1798178130.3885753,
+    "ast_hash": "5291d1fe6f721e7a49640b64bf343c08",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Learning Activity Sheet/LAS_G7_Science_Q1_W7_FV.pdf": {
+    "mtime": 1798175480.742371,
+    "seen": 1798178130.3885753,
+    "ast_hash": "a5283b7cf12029a08df5a684ddf19932",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Learning Activity Sheet/LAS_G7_Science_Q1_W8_FV.pdf": {
+    "mtime": 1798175480.7493732,
+    "seen": 1798178130.3885753,
+    "ast_hash": "369ea6d3cd271820c1b8c6b74c817e70",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Lesson Exemplar/LE-Grade 7- Science-Q1-W2-FV.pdf": {
+    "mtime": 1798175480.7543714,
+    "seen": 1798178130.3885753,
+    "ast_hash": "088486e4189cda1201765a6712d191d6",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Lesson Exemplar/LE-Grade 7- Science-Q1-W3-FV.pdf": {
+    "mtime": 1798175480.7603724,
+    "seen": 1798178130.3885753,
+    "ast_hash": "a1e53012bec4b3df7f193fe68105188a",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Lesson Exemplar/LE-Grade 7- Science-Q1-W6-FV.pdf": {
+    "mtime": 1798175480.7673705,
+    "seen": 1798178130.3885753,
+    "ast_hash": "f1259792bebff2f0c1971ccdb1e48d68",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Lesson Exemplar/LE-Grade 7- Science-Q1-W7-FV.pdf": {
+    "mtime": 1798175480.7743704,
+    "seen": 1798178130.3885753,
+    "ast_hash": "4064a56cfb75033e86cb7e6f401c5f4e",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Lesson Exemplar/LE-Grade 7- Science-Q1-W8-FV.pdf": {
+    "mtime": 1798175480.7813976,
+    "seen": 1798178130.3885753,
+    "ast_hash": "7c46448f68169af2301fa042afce8fd0",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Lesson Exemplar/LE-Grade 7-Science-Q1-W1-FV.pdf": {
+    "mtime": 1798175480.788376,
+    "seen": 1798178130.3885753,
+    "ast_hash": "2aa9d03f9b524dc24b794bb87e1457a8",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Lesson Exemplar/LE-Grade 7-Science-Q1-W4-FV.pdf": {
+    "mtime": 1798175480.7933714,
+    "seen": 1798178130.3885753,
+    "ast_hash": "1d642e287c7650bf20abd305bcfd6b99",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 1/GRADE 7 SCIENCE  Lesson Exemplar/LE-Grade 7-Science-Q1-W5-FV.pdf": {
+    "mtime": 1798175480.7993786,
+    "seen": 1798178130.3885753,
+    "ast_hash": "efe78b2f9622646b6eeb98c0bd1c4b89",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE  Learning Activity Sheet/Q2_WS_Science 7_Lesson 2_Week 2.pdf": {
+    "mtime": 1798175480.8043768,
+    "seen": 1798178130.3885753,
+    "ast_hash": "448fbf1e55f018ccbb39ab8c863ac010",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE  Learning Activity Sheet/Q2_WS_Science 7_Lesson 3_Week 3.pdf": {
+    "mtime": 1798175480.8088925,
+    "seen": 1798178130.3885753,
+    "ast_hash": "063458af0503378c0a94466493fb6abc",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE  Learning Activity Sheet/Q2_WS_Science-7_Lesson-4_Week 4.pdf": {
+    "mtime": 1798175480.8169389,
+    "seen": 1798178130.3885753,
+    "ast_hash": "bab3bedd36b920441f86f2f501e252bf",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE  Learning Activity Sheet/Q2_WS_Science-7_Lesson-5_Week 5.pdf": {
+    "mtime": 1798175480.8239062,
+    "seen": 1798178130.3885753,
+    "ast_hash": "69805c91495a0ee20f89c4b00b1bf79a",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE  Learning Activity Sheet/Q2_WS_Science-7_Lesson-6_Week 6.pdf": {
+    "mtime": 1798175480.833934,
+    "seen": 1798178130.3885753,
+    "ast_hash": "6b2babece5492b3dda6ac12355359026",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE  Learning Activity Sheet/Q2_WS_Science-7_Lesson-7_Week 7.pdf": {
+    "mtime": 1798175480.8379016,
+    "seen": 1798178130.3885753,
+    "ast_hash": "4570786d858f28aeb8f91dd94f2a1df9",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE  Learning Activity Sheet/Q2_WS_Science-7_Lesson-8_Week 8.pdf": {
+    "mtime": 1798175480.8419025,
+    "seen": 1798178130.3885753,
+    "ast_hash": "0ac5d054838c70aadfd06d3ede1544d0",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE  Learning Activity Sheet/Science7_LAS_W1_V3.pdf": {
+    "mtime": 1798175480.8459024,
+    "seen": 1798178130.3885753,
+    "ast_hash": "6bb77fa566a7231ee0fe0cc2cfe5c466",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE Lesson Exemplar/Grade 7_LEs_W1_V3.pdf": {
+    "mtime": 1798175480.852946,
+    "seen": 1798178130.3885753,
+    "ast_hash": "832848ea4e62c5d632229c94cdce2c4a",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE Lesson Exemplar/Q2_LE_Science 7_Lesson 6_Week 6.pdf": {
+    "mtime": 1798175480.8649344,
+    "seen": 1798178130.3885753,
+    "ast_hash": "9e409eaedd4040381e5a7d0e510c196a",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE Lesson Exemplar/Q2_LE_Science-7_Lesson-4_Week 4.pdf": {
+    "mtime": 1798175480.8709335,
+    "seen": 1798178130.3885753,
+    "ast_hash": "c3a64f7d602273ab16553040eb34f4d7",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE Lesson Exemplar/Q2_LE_Science-7_Lesson-5_Week 5.pdf": {
+    "mtime": 1798175480.8799098,
+    "seen": 1798178130.3885753,
+    "ast_hash": "9f767d49c6c12465e7db514120bdcdb7",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE Lesson Exemplar/Q2_LE_Science7_Lesson-2_Week 2.pdf": {
+    "mtime": 1798175480.888901,
+    "seen": 1798178130.3885753,
+    "ast_hash": "d03f8505f10fe641e90de688ad4bf696",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE Lesson Exemplar/Q2_LE_Science7_Lesson-3_Week 3.pdf": {
+    "mtime": 1798175480.8959038,
+    "seen": 1798178130.3885753,
+    "ast_hash": "837c31f2de0014988d8c946e1dd05299",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE Lesson Exemplar/Q2_LE_Science7_Lesson-7_Week 7.pdf": {
+    "mtime": 1798175480.901904,
+    "seen": 1798178130.3885753,
+    "ast_hash": "1d6ee0484a6aa11237ebac32b07043a9",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 2/GRADE 7 SCIENCE Lesson Exemplar/Q2_LE_Science7_Lesson-8_Week 8.pdf": {
+    "mtime": 1798175480.9069033,
+    "seen": 1798178130.3885753,
+    "ast_hash": "dd252a887bd87ad3e89b3f319cad15c3",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE  Learning Activity Sheet/Q3_WS_Science 7_Lesson 1_Week 1.pdf": {
+    "mtime": 1798175480.9114268,
+    "seen": 1798178130.3885753,
+    "ast_hash": "0735af81c7dc6b4fa242003722254856",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE  Learning Activity Sheet/Q3_WS_Science 7_Lesson 2_Week 2.pdf": {
+    "mtime": 1798175480.9154413,
+    "seen": 1798178130.3885753,
+    "ast_hash": "23bcf6763e2f1ef7c9b0f0422dc7bb7f",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE  Learning Activity Sheet/Q3_WS_Science 7_Lesson 3_Week 3.pdf": {
+    "mtime": 1798175480.9214256,
+    "seen": 1798178130.3885753,
+    "ast_hash": "5cbe43938b429e016f8a1c912e2fcd9e",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE  Learning Activity Sheet/Q3_WS_Science 7_Lesson 4_Week 4.pdf": {
+    "mtime": 1798175480.9284167,
+    "seen": 1798178130.3885753,
+    "ast_hash": "8b39e7e4ee7c6150a6ba07ffb5973a3d",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE  Learning Activity Sheet/Q3_WS_Science 7_Lesson 5_Week 5.pdf": {
+    "mtime": 1798175480.9314156,
+    "seen": 1798178130.3885753,
+    "ast_hash": "e37a1dba066d97c041c748fd3744615b",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE  Learning Activity Sheet/Q3_WS_Science 7_Lesson 6_Week 6.pdf": {
+    "mtime": 1798175480.934415,
+    "seen": 1798178130.3885753,
+    "ast_hash": "25d7aa02ae900262e9e124fe5b8ff752",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE  Learning Activity Sheet/Q3_WS_Science 7_Lesson 7_Week 7.pdf": {
+    "mtime": 1798175480.9364166,
+    "seen": 1798178130.3885753,
+    "ast_hash": "02e18df8f4656d548a0afeb207728842",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE  Learning Activity Sheet/Q3_WS_Science 7_Lesson 8_Week 8.pdf": {
+    "mtime": 1798175480.939415,
+    "seen": 1798178130.3885753,
+    "ast_hash": "76f2b737ea702abf8a69eb44325f5b9a",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE Lesson Exemplar/Q3_LE_Science 7_Lesson 1_Week 1.pdf": {
+    "mtime": 1798175480.9414506,
+    "seen": 1798178130.3885753,
+    "ast_hash": "729259f064f7ef23877707d1d36bcaad",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE Lesson Exemplar/Q3_LE_Science 7_Lesson 2_Week 2.pdf": {
+    "mtime": 1798175480.948453,
+    "seen": 1798178130.3885753,
+    "ast_hash": "ff2b4b6723e1682bd875535359e35e49",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE Lesson Exemplar/Q3_LE_Science 7_Lesson 3_Week 3.pdf": {
+    "mtime": 1798175480.9534502,
+    "seen": 1798178130.3885753,
+    "ast_hash": "d1b5759a13913ee6ba88ae676bf5fa94",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE Lesson Exemplar/Q3_LE_Science 7_Lesson 4_Week 4.pdf": {
+    "mtime": 1798175480.96342,
+    "seen": 1798178130.3885753,
+    "ast_hash": "b39313032719785d6dec032e4a1276d9",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE Lesson Exemplar/Q3_LE_Science 7_Lesson 5_Week 5.pdf": {
+    "mtime": 1798175480.9694202,
+    "seen": 1798178130.3885753,
+    "ast_hash": "34cbf29118ccf45165b296bf31a47307",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE Lesson Exemplar/Q3_LE_Science 7_Lesson 6_Week 6.pdf": {
+    "mtime": 1798175480.9744172,
+    "seen": 1798178130.3885753,
+    "ast_hash": "aee6b07d659ed6dbe51aa887e6e48ea6",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE Lesson Exemplar/Q3_LE_Science 7_Lesson 7_Week 7.pdf": {
+    "mtime": 1798175480.9794304,
+    "seen": 1798178130.3885753,
+    "ast_hash": "78b4bd500c265cf76dd5f02c09cf9dce",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 3/GRADE 7 SCIENCE Lesson Exemplar/Q3_LE_Science 7_Lesson 8_week 8.pdf": {
+    "mtime": 1798175480.9824188,
+    "seen": 1798178130.3885753,
+    "ast_hash": "96c27f4cad1c2d3b8f09ea70521e920d",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE  Learning Activity Sheet/Q4_WS_Science 7_Lesson 1_Week 1.pdf": {
+    "mtime": 1798175480.9854424,
+    "seen": 1798178130.3885753,
+    "ast_hash": "b7ec6ebe91ab5f2bb4fdb277eef109f9",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE  Learning Activity Sheet/Q4_WS_Science 7_Lesson 2_Week 2.pdf": {
+    "mtime": 1798175480.9874198,
+    "seen": 1798178130.3885753,
+    "ast_hash": "adce165ab55938711159f2bd6c96f3b5",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE  Learning Activity Sheet/Q4_WS_Science 7_Lesson 3_Week 3.pdf": {
+    "mtime": 1798175480.990417,
+    "seen": 1798178130.3885753,
+    "ast_hash": "a6679f6a3745eda8cc7a9b8a9781ee2f",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE  Learning Activity Sheet/Q4_WS_Science 7_Lesson 4_Week 4.pdf": {
+    "mtime": 1798175480.9924176,
+    "seen": 1798178130.3885753,
+    "ast_hash": "26d1c304d5e007a73a1d95138e42ab6d",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE  Learning Activity Sheet/Q4_WS_Science 7_Lesson 5_Week 5.pdf": {
+    "mtime": 1798175480.9964492,
+    "seen": 1798178130.3885753,
+    "ast_hash": "4837f5db9709eae6437341581ae749a6",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE  Learning Activity Sheet/Q4_WS_Science 7_Lesson 6_Week 6.pdf": {
+    "mtime": 1798175480.9994235,
+    "seen": 1798178130.3885753,
+    "ast_hash": "9b2e378236d8b45a0766ff923402e1dc",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE  Learning Activity Sheet/Q4_WS_Science 7_Lesson 7_Week 7.pdf": {
+    "mtime": 1798175481.0024238,
+    "seen": 1798178130.3885753,
+    "ast_hash": "c9cf2ba5c7f117a9bbdd1c40b70f6b36",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE  Learning Activity Sheet/Q4_WS_Science 7_Lesson 8_Week 8.pdf": {
+    "mtime": 1798175481.0064228,
+    "seen": 1798178130.3885753,
+    "ast_hash": "2da9325d4b2a395629cd6e29eccd718c",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE Lesson Exemplar/Q4_LE_Science 7_Lesson 1_Week 1.pdf": {
+    "mtime": 1798175481.0147932,
+    "seen": 1798178130.3885753,
+    "ast_hash": "af72bb233cdd7f7ad200f41516b6f6f3",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE Lesson Exemplar/Q4_LE_Science 7_Lesson 2_Week 2.pdf": {
+    "mtime": 1798175481.020794,
+    "seen": 1798178130.3885753,
+    "ast_hash": "7fb58c403ef85f9c4199c365b1168618",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE Lesson Exemplar/Q4_LE_Science 7_Lesson 3_Week 3.pdf": {
+    "mtime": 1798175481.0277925,
+    "seen": 1798178130.3885753,
+    "ast_hash": "cac8225128901e0c76ebf7001c7ab69d",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE Lesson Exemplar/Q4_LE_Science 7_Lesson 4_Week 4.pdf": {
+    "mtime": 1798175481.0347888,
+    "seen": 1798178130.3885753,
+    "ast_hash": "6302bba818a0eff9a84e30f40c6971c6",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE Lesson Exemplar/Q4_LE_Science 7_Lesson 5_Week 5.pdf": {
+    "mtime": 1798175481.0397902,
+    "seen": 1798178130.3885753,
+    "ast_hash": "34fb6fb6c04c34f5d667690c9676ae88",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE Lesson Exemplar/Q4_LE_Science 7_Lesson 6_Week 6.pdf": {
+    "mtime": 1798175481.0437925,
+    "seen": 1798178130.3885753,
+    "ast_hash": "3d3de64ea352831e8fd1a3f7427d9bc9",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE Lesson Exemplar/Q4_LE_Science 7_Lesson 7_Week 7.pdf": {
+    "mtime": 1798175481.0507925,
+    "seen": 1798178130.3885753,
+    "ast_hash": "3965716445da6ef38414e9e4760b3cc5",
+    "semantic_hash": ""
+  },
+  "References/LR-Portal Grade 7/Quarter 4/GRADE 7 SCIENCE Lesson Exemplar/Q4_LE_Science 7_Lesson 8_Week 8.pdf": {
+    "mtime": 1798175481.0567906,
+    "seen": 1798178130.3885753,
+    "ast_hash": "0366fafc9e346b81b8e5140fd76e6928",
+    "semantic_hash": ""
+  },
+  "References/resources/DM_130_s2026_Imus_with_DO_003.pdf": {
+    "mtime": 1798177664.6240754,
+    "seen": 1798178130.3885753,
+    "ast_hash": "77238483f036e00e0e5e0405aca87083",
+    "semantic_hash": ""
+  },
+  "References/resources/DO_s2024_010.pdf": {
+    "mtime": 1798177568.527776,
+    "seen": 1798178130.3885753,
+    "ast_hash": "2242377ff61f15a275d607da93dad84f",
+    "semantic_hash": ""
+  },
+  "References/resources/DO_s2024_012.pdf": {
+    "mtime": 1798177556.3812754,
+    "seen": 1798178130.3885753,
+    "ast_hash": "8ce22875569a4881a75c66ee3b249345",
+    "semantic_hash": ""
+  },
+  "References/resources/DO_s2026_009.pdf": {
+    "mtime": 1798177638.1795857,
+    "seen": 1798178130.3885753,
+    "ast_hash": "ab2b656db7cf947d4eb9deaad084a7a8",
+    "semantic_hash": ""
+  },
+  "References/resources/DO_s2026_016.pdf": {
+    "mtime": 1798177636.2219133,
+    "seen": 1798178130.3885753,
+    "ast_hash": "072fc61d4ae0e78f9b80ff858ffcea21",
+    "semantic_hash": ""
+  },
+  "References/resources/FAQs-MATATAG-Curriculum.pdf": {
+    "mtime": 1798177556.1438773,
+    "seen": 1798178130.3885753,
+    "ast_hash": "8758ea93dddac7303ad18699f47dc1c4",
+    "semantic_hash": ""
+  },
+  "References/science-7-matatag-q3-book.pdf": {
+    "mtime": 1798175481.1993086,
+    "seen": 1798178130.3885753,
+    "ast_hash": "c91df74826366f0ac3a9ec4bfb2f2996",
+    "semantic_hash": ""
+  },
+  "References/Daily Lesson Plan (Good For 1 week)/958086119_2321229292067916_6016384295824233312_n.jpg": {
+    "mtime": 1798175480.6707554,
+    "seen": 1798178130.3885753,
+    "ast_hash": "6738ca301526d06115c456525804c916",
+    "semantic_hash": ""
+  },
+  "References/Daily Lesson Plan (Good For 1 week)/958207244_1014314251752839_7409618223141013120_n.jpg": {
+    "mtime": 1798175480.6737556,
+    "seen": 1798178130.3885753,
+    "ast_hash": "139f6724e6c73c3aeb3e28e86974cf03",
+    "semantic_hash": ""
+  },
+  "References/Daily Lesson Plan (Good For 1 week)/958277024_1194525529688510_5960440126765669633_n.jpg": {
+    "mtime": 1798175480.676756,
+    "seen": 1798178130.3885753,
+    "ast_hash": "5f5e4b1b48cece891031fe5991ce1a44",
+    "semantic_hash": ""
+  },
+  "References/Daily Lesson Plan (Good For 1 week)/958277041_2621495918356849_4130084298570447432_n.jpg": {
+    "mtime": 1798175480.6787593,
+    "seen": 1798178130.3885753,
+    "ast_hash": "fecba08cc989d7c36679149261e888db",
+    "semantic_hash": ""
+  },
+  "References/Daily Lesson Plan (Good For 1 week)/958277164_1935121751177352_3279895330232162925_n.jpg": {
+    "mtime": 1798175480.6817672,
+    "seen": 1798178130.3885753,
+    "ast_hash": "a656895927bf4037560db5d35bd21eef",
+    "semantic_hash": ""
+  },
+  "References/Daily Lesson Plan (Good For 1 week)/958277216_1206226492323123_6354849621554400685_n.jpg": {
+    "mtime": 1798175480.6847956,
+    "seen": 1798178130.3885753,
+    "ast_hash": "b39bee63246d0758965f740288eed842",
+    "semantic_hash": ""
+  },
+  "References/Daily Lesson Plan (Good For 1 week)/958280051_1186750760532285_2644404544617215853_n.jpg": {
+    "mtime": 1798175480.687755,
+    "seen": 1798178130.3885753,
+    "ast_hash": "915ea2fdab8e350d9f23a52334be7c6a",
+    "semantic_hash": ""
+  },
+  "References/resources/LINKS.md": {
+    "mtime": 1798178297.8742433,
+    "seen": 1798178304.0606573,
+    "ast_hash": "9700fa4a792a2667b4fe0f85429dec02",
+    "semantic_hash": ""
+  },
+  "References/resources/SOURCES.md": {
+    "mtime": 1798178297.8502233,
+    "seen": 1798178304.0606573,
+    "ast_hash": "787d94c5fecabc68a431887e133fd00d",
+    "semantic_hash": ""
+  },
+  "docs/guidelines/alignment.md": {
+    "mtime": 1798178297.7987154,
+    "seen": 1798178304.0606573,
+    "ast_hash": "d33968fcd9708b00182da2e6614bd22b",
+    "semantic_hash": ""
+  },
+  "docs/guidelines/curriculum.md": {
+    "mtime": 1798178253.3705592,
+    "seen": 1798178304.0606573,
+    "ast_hash": "35f35bce704869b84ab96ef60e783b5a",
+    "semantic_hash": ""
+  },
+  "docs/guidelines/ilaw-format.md": {
+    "mtime": 1798178297.7731955,
+    "seen": 1798178304.0606573,
+    "ast_hash": "6aa744cd7fa3720078554fb3197b161b",
+    "semantic_hash": ""
+  },
+  "docs/guidelines/slides-and-activities.md": {
+    "mtime": 1798178297.8246937,
+    "seen": 1798178304.0606573,
+    "ast_hash": "da51c0f0737ce2383efd275d3832a903",
+    "semantic_hash": ""
+  },
+  "scripts/link_curriculum.py": {
+    "mtime": 1798178322.8075397,
+    "seen": 1798178326.8985176,
+    "ast_hash": "b4db0e9bb19e3d70fdf9ef62e37a40ea",
+    "semantic_hash": ""
+  },
+  ".claude/skills/alignment-check/scripts/check_plan.py": {
+    "mtime": 1798179331.5878491,
+    "seen": 1798179338.673003,
+    "ast_hash": "d8881c88692386851e2a42e848378f43",
+    "semantic_hash": ""
+  },
+  ".claude/skills/lesson-plan/scripts/build_plan.py": {
+    "mtime": 1798179331.5868454,
+    "seen": 1798179338.673003,
+    "ast_hash": "17b4457ee79e54a442908f59e9f2df86",
+    "semantic_hash": ""
+  },
+  ".claude/skills/lesson-plan/scripts/make_template.py": {
+    "mtime": 1798179292.0294926,
+    "seen": 1798179338.673003,
+    "ast_hash": "2f95edc52cd42497227b82d314e7f3e2",
+    "semantic_hash": ""
+  },
+  "lesson-plans/term-3/week-01/heat-and-temperature.json": {
+    "mtime": 1798179331.588851,
+    "seen": 1798179338.673003,
+    "ast_hash": "abf138bed3f5ee18452115ff4c5b1e04",
+    "semantic_hash": ""
+  },
+  ".claude/agents/alignment-reviewer.md": {
+    "mtime": 1798179293.2599907,
+    "seen": 1798179338.673003,
+    "ast_hash": "2f86fcb3de47fd02b46622423ad7f2ea",
+    "semantic_hash": ""
+  },
+  ".claude/agents/curriculum-researcher.md": {
+    "mtime": 1798179293.2237878,
+    "seen": 1798179338.673003,
+    "ast_hash": "f3fdf92f11c2c834268dcc4f905d6b7f",
+    "semantic_hash": ""
+  },
+  ".claude/agents/science-reviewer.md": {
+    "mtime": 1798179293.3021126,
+    "seen": 1798179338.673003,
+    "ast_hash": "567f75b2e7ad63ae384fe3a870671665",
+    "semantic_hash": ""
+  },
+  ".claude/skills/alignment-check/SKILL.md": {
+    "mtime": 1798179293.1962621,
+    "seen": 1798179338.673003,
+    "ast_hash": "208d90d4ef1039af89bff47b77f39558",
+    "semantic_hash": ""
+  },
+  ".claude/skills/lesson-plan/SKILL.md": {
+    "mtime": 1798179331.5878491,
+    "seen": 1798179338.673003,
+    "ast_hash": "4ee1acf14c01a8d2bd372fbcf3eb4078",
+    "semantic_hash": ""
+  },
+  "docs/USER-GUIDE.md": {
+    "mtime": 1798180987.3906312,
+    "seen": 1798180995.1901784,
+    "ast_hash": "285a58bc16bd8c7f40d7c132a59fd071",
+    "semantic_hash": ""
+  },
+  ".claude/skills/activity-sheet/scripts/build_sheet.py": {
+    "mtime": 1798180929.062374,
+    "seen": 1798180995.1901784,
+    "ast_hash": "1068d763303c3ae2ba9240dd8d2bad17",
+    "semantic_hash": ""
+  },
+  ".claude/skills/lesson-slides/scripts/build_slides.py": {
+    "mtime": 1798180929.0914295,
+    "seen": 1798180995.1901784,
+    "ast_hash": "7277a6b00abcb5013dab0d417901f3b1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/weekly-log/assets/example.json": {
+    "mtime": 1798180929.804535,
+    "seen": 1798180995.1901784,
+    "ast_hash": "d13da30df4543354ac82cfc01c802de6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/weekly-log/scripts/build_log.py": {
+    "mtime": 1798180929.1179597,
+    "seen": 1798180995.1901784,
+    "ast_hash": "f1a4c2a82a62d6b8fa78f793859c49d9",
+    "semantic_hash": ""
+  },
+  "lesson-plans/term-3/week-01/heat-and-temperature-activity-sheet.json": {
+    "mtime": 1798180987.2297716,
+    "seen": 1798180995.1901784,
+    "ast_hash": "b2ebf74c7c5845843ad8517821cf352b",
+    "semantic_hash": ""
+  },
+  "lesson-plans/term-3/week-01/heat-and-temperature-slides.json": {
+    "mtime": 1798180987.1929479,
+    "seen": 1798180995.1901784,
+    "ast_hash": "8609b2eec4706ffbb4f781dccd27c465",
+    "semantic_hash": ""
+  },
+  ".claude/skills/activity-sheet/SKILL.md": {
+    "mtime": 1798180987.268903,
+    "seen": 1798180995.1901784,
+    "ast_hash": "b1b39f65d8b852bbe15cb62045332692",
+    "semantic_hash": ""
+  },
+  ".claude/skills/lesson-slides/SKILL.md": {
+    "mtime": 1798180987.2959242,
+    "seen": 1798180995.1901784,
+    "ast_hash": "7e6cba94420dabd4ee6b368f23f45695",
+    "semantic_hash": ""
+  },
+  ".claude/skills/weekly-log/SKILL.md": {
+    "mtime": 1798180987.3204775,
+    "seen": 1798180995.1901784,
+    "ast_hash": "bbd76a12bfb46a984226ddc4ba401810",
+    "semantic_hash": ""
+  }
+}

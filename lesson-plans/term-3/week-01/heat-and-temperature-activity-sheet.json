@@ -1,0 +1,26 @@
+{
+  "title": "Spoon in Three Waters",
+  "paper": "short",
+  "objective": "Describe how heat moves between a spoon and water, and tell what happens to their temperatures.",
+  "minutes": 17,
+  "materials": "3 clear heat-safe glasses or mugs, 1 metal spoon, hot water, tap water, cold water, timer, thermometer (if available)",
+  "safety": "Your teacher will pour the hot water. Hold only the dry end of the spoon and touch it briefly. Wipe spills right away.",
+  "steps": [
+    "Choose a timer, a spoon handler, a recorder and a reporter.",
+    "Label the glasses hot, tap and cold. Record each starting temperature, or write hot, tap or cold.",
+    "Put the spoon in the hot water for 1 minute. Take it out, feel the handle briefly, and record.",
+    "Move the spoon to the tap water for 1 minute. Record any change in the spoon and the water.",
+    "Move the spoon to the cold water for 1 minute. Record again."
+  ],
+  "table": [["Glass", "Starting temperature", "Spoon after 1 minute", "Water after 1 minute"], ["Hot water", "", "", ""], ["Tap water", "", "", ""], ["Cold water", "", "", ""]],
+  "widths": [1.3, 1.9, 1.9, 1.9],
+  "questions": [
+    {"q": "What happened to the temperature of the spoon in each glass?", "a": "It went up in the hot water, then went down in the tap water and again in the cold water."},
+    {"lines": 3, "q": "What happened to the tap water and the cold water when the warmer spoon was placed in them?", "a": "They warmed slightly. The change may be too small to feel or measure because there is much more water than spoon."},
+    {"lines": 3, "q": "What can you conclude about the direction of heat transfer?", "a": "Heat moves from the hotter object to the cooler one until both reach the same temperature."}
+  ],
+  "other_ways": "Draw the spoon in each glass and add arrows to show where heat moved.",
+  "expected": ["Hot water: the spoon warms up; the water cools very slightly.", "Tap water: the spoon cools; the water warms very slightly.", "Cold water: the spoon cools further; the water warms very slightly."],
+  "teacher_notes": ["Use water that is hot but not boiling, and pour it yourself.", "Without enough hot water, do one demonstration while learners record.", "Try the activity before class. A larger metal spoon makes the change easier to feel."],
+  "source": "Adapted and shortened from DepEd Learning Activity Sheet, Science 7, Quarter 3 Week 7, Activity 2."
+}

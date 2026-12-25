@@ -1,0 +1,44 @@
+{
+  "header": {
+    "lesson": "Meiosis; Reproduction", "area": "Science 7", "term_week": "Term 2 | Week 4 | October 5-9, 2026",
+    "section": "Grade 7 - [sections]", "teacher": "[name]",
+    "references": "DepEd Science 7 Lesson Exemplar (Quarter 2 Week 5 and 6); K to 10 Science Curriculum Guide; LAS Q2; Khan Academy",
+    "ai_declaration": "[State which tool was used and what it did, or write: No AI was used.]"
+  },
+  "competencies": [
+    "Explain that genetic information is passed on to offspring from both parents by the process of meiosis and fertilization",
+    "Differentiate sexual from asexual reproduction in terms of: a. number of parents involved; b. similarities of offspring to parents"
+  ],
+  "learner_context": "Learners have previously studied the cell cycle, mitosis, and meiosis. They can identify major stages of cell division but may still confuse the purposes and outcomes of mitosis and meiosis. Since learners have varied levels of reading comprehension and participation, activities will use visuals, simple examples, guided questions, and short collaborative tasks.",
+  "sessions": [
+    {"objectives": ["identify the stages of meiosis based on their major events;", "recall important concepts and terms related to meiosis; and", "explain how meiosis produces gametes that carry genetic information."],
+     "pre_lesson": [{"bullets": ["Flash the eight stages of meiosis and ask quick oral questions."]}],
+     "flow": [{"bullets": ["Activity 1: Meiosis Identification Quiz", "Activity 2: Meiosis Crossword Puzzle", "Check answers and clarify misconceptions."]}],
+     "resources": "Science 7 book, LAS, slide deck", "integration": "English: Reading and interpreting clues in the quiz and crossword",
+     "assessment": "Activity serves as the assessment", "extended": "Complete the statement: “Meiosis is important because it produces ______ that carry ______.”",
+     "reflection": "Were learners able to identify the stages of meiosis and explain why meiosis is important in passing genetic information?"},
+    {"objectives": ["define asexual reproduction;", "identify common types or examples of asexual reproduction;", "describe asexual reproduction in terms of the number of parents and similarity of offspring."],
+     "pre_lesson": [{"bullets": ["Show pictures of organisms reproducing.", "Ask: “How many parents do you think are needed to produce the new organism?”"]}],
+     "flow": [{"bullets": ["Introduce examples of asexual reproduction.", "Activity: “Asexual or Not?” Learners classify situations or pictures.", "Ask: How many parents are involved? Are the offspring usually very similar to the parent?"]}],
+     "resources": "Science 7 book, LAS, slide deck", "integration": "Environmental awareness, visual literacy",
+     "assessment": [{"steps": ["Asexual reproduction involves ____ parent.", "The offspring are usually ____ to the parent.", "Give one example of asexual reproduction."]}],
+     "extended": "Draw one example of an organism that reproduces asexually and label the parent and offspring.",
+     "reflection": "Were learners able to identify the characteristics of asexual reproduction and distinguish it from sexual reproduction?"},
+    {"objectives": ["define sexual reproduction;", "explain the role of gametes and fertilization;", "identify the number of parents involved."],
+     "pre_lesson": [{"bullets": ["“Remember the gametes”", "Review: meiosis → haploid gametes", "Ask: “Where do sperm and egg cells come from?”"]}],
+     "flow": [{"bullets": ["Activity 1: “Two Parents, One Offspring”", "Activity 2: “Same or Different?” Learners classify simple situations as sexual or asexual.", "Ask: Why can offspring have different combinations of traits?"]}],
+     "resources": "Science 7 book, LAS, slide deck", "integration": "Health and life science, critical thinking", "assessment": "10-item quiz",
+     "extended": "Complete: “Asexual reproduction involves ____ parent, while sexual reproduction involves ____ parents.”",
+     "reflection": "Were learners able to distinguish sexual and asexual reproduction based on the number of parents and the similarity of offspring?"},
+    {"objectives": "Summative test on the concepts taught during the four-week sequence.", "pre_lesson": [{"bullets": ["“Ready, Recall, Relax”", "Give simple reminders."]}],
+     "flow": [{"bullets": ["Learners answer the summative test independently.", "Clarify misconceptions.", "Record common errors."]}],
+     "resources": "Test papers, answer sheets", "integration": "Reading comprehension, scientific reasoning", "assessment": "Scores from the summative test", "extended": "N/A",
+     "reflection": "Which competency showed the highest mastery? Which had the most errors?"},
+    {"objectives": "Remediation and enrichment based on the test results.", "pre_lesson": [{"bullets": ["Group learners according to their needs."]}],
+     "flow": [{"bullets": ["Learners who need support retake the test and do remedial activities.", "Learners with partial mastery do remedial activities.", "Learners who showed mastery do enrichment activities."]}],
+     "resources": "LAS, Science 7 book", "integration": "Collaboration, self-assessment", "assessment": "Scores from the activities",
+     "extended": "Remediation: more practice on the least-mastered competency. Enrichment: an infographic or concept map on mitosis, meiosis, fertilization and reproduction.",
+     "reflection": "What concepts should be revisited in the next unit?"}
+  ],
+  "signatures": [{"label": "Prepared by:", "name": "[NAME]", "position": "[Position]"}, {"label": "Checked by:", "name": "[NAME]", "position": "[Position]"}, {"label": "Noted by:", "name": "[NAME]", "position": "[Position]"}]
+}
